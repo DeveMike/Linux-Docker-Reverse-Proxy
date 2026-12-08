@@ -1,0 +1,18 @@
+server {
+    listen 80;
+    listen [::]:80;
+    listen 443 ssl;
+    listen [::]:443 ssl;
+
+    server_name srv018.dyn.oulu.net;
+
+    ssl_certificate     /etc/ssl/certs/dyn.oulu.net.pem;
+    ssl_certificate_key /etc/ssl/private/dyn.oulu.net.key;
+
+    root /var/www/srv018;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}
