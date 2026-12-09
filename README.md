@@ -1,6 +1,7 @@
 # Linux week 6
 
 Task A: SearXNG in a Docker container, Nginx reverse proxy forwards /salainenhakukone to it.
+
 Task B: DNS name srv018.dyn.oulu.net, HTTPS with wildcard certificate and two Nginx virtual hosts.
 
 ## Links
